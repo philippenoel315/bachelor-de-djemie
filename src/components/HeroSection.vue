@@ -30,7 +30,7 @@ const scrollToSection = inject('scrollToSection')
       <div class="hero__meta">
         <div class="hero__meta-row">
           <span class="hero__meta-label">Date</span>
-          <span class="hero__meta-value">[À confirmer]</span>
+          <span class="hero__meta-value">18 juillet</span>
         </div>
         <div class="hero__meta-row">
           <span class="hero__meta-label">Lieu</span>

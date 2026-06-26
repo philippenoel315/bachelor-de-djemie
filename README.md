@@ -37,7 +37,6 @@ URL live : `https://[owner].github.io/bachelor-de-djemie/`
 
 Les placeholders entre crochets sont à remplacer avant le lancement officiel :
 
-- `[À confirmer]` — Date exacte de l'événement (Hero)
 - `[Numéro de téléphone]` — Si pertinent
 - `[Adresse civique]` — Adresse précise de la pool party chez Sam
 - Détails des bars/clubs à confirmer dans la section Programme
